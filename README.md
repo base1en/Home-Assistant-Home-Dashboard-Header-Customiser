@@ -39,9 +39,9 @@ Ctrl+F5/Ctrl+Shift+R will not fix this issue while HA is still loading.
 This is a cosmetic startup/reload issue and does not affect the module once it
 has been injected.
 - Renaming the dashboard shortcuts lead to, or changing where the shortcut leads sometimes results in stale cache,
-Ctrl+F5/Ctrl+Shift+R will not fix this issue, appending "?v=(the current date in yyyy/mm/dd)" to the broken shortcut
-line in the JS to bust the cache and a home assistant restart resolves it. If you're using the MCP component of HA,
-the LLM you have linked up to it can do this for you
+Ctrl+F5/Ctrl+Shift+R will not fix this issue, appending "?v=(the current date in yyyy/mm/dd format)" to the broken shortcut
+line in the JS to bust the cache and a home assistant restart resolves it.
+If you're using the MCP component of HA, the LLM you have linked up to it can do this for you.
 
 ## What problem it solves
 
