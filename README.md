@@ -38,10 +38,9 @@ the page or switch to another view and then return to the overview page.
 Ctrl+F5/Ctrl+Shift+R will not fix this issue while HA is still loading.
 This is a cosmetic startup/reload issue and does not affect the module once it
 has been injected.
-- Renaming the dashboard shortcuts lead to, or changing where the shortcut leads sometimes results in stale cache,
-Ctrl+F5/Ctrl+Shift+R will not fix this issue, appending "?v=(the current date in yyyy/mm/dd format)" to the broken shortcut
-line in the JS to bust the cache and a home assistant restart resolves it.
-If you're using the MCP component of HA, the LLM you have linked up to it can do this for you.
+- Changing a shortcut's destination or configuration can occasionally leave Home Assistant displaying stale navigation data. A normal browser hard-refresh may not resolve this.
+If it occurs, append a unique cache-busting query parameter to the module URL in frontend.extra_module_url, then restart Home Assistant.
+For example, change /local/overview-title.js to /local/overview-title.js?v=20261216.
 
 ## What problem it solves
 
