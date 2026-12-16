@@ -102,7 +102,7 @@ The title is inserted directly into a CSS content property. Avoid quotation mark
 
 **label** – short text used for the button's tooltip and `aria-label`.
 
-**path** – the URL to navigate to (e.g. `/energy`).
+**path** – the URL to navigate to (e.g. `/energy-meter`).
 
 Home Assistant Builder (HAB) requires a hyphen in dashboard URL paths created through its dashboard-path workflow. Paths without one may be rejected as `invalid_format`. This is a HAB validation requirement, not a universal rule for all Home Assistant URLs.
 
