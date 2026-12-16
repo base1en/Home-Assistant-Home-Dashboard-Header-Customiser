@@ -140,14 +140,14 @@
     const style = shadow.querySelector("style.overview-title-style");
     const toolbar = shadow.querySelector(".toolbar");
 
-    /* Replace "Home" with your chosen language. Examples: 
-    * German "Startseite", French "Accueil", Spanish "Inicio", Italian "Home", Dutch "Thuis", Swedish "Hem", Portuguese "Início", Danish/Norwegian "Hjem", Polish "Dom". */
     if (SCOPED()) {
       if (!style) {
         const s = document.createElement("style");
         s.className = "overview-title-style";
         s.textContent =
           ".main-title{font-size:0!important}" +
+    /* Replace "Home" with your chosen language. Examples: 
+     * German "Startseite", French "Accueil", Spanish "Inicio", Italian "Home", Dutch "Thuis", Swedish "Hem", Portuguese "Início", Danish/Norwegian "Hjem", Polish "Dom". */
           '.main-title::before{content:"Home";font-size:1.5rem;display:inline-block;line-height:1;vertical-align:middle}' +
           "div.overview-shortcuts{display:inline-flex;align-items:center;gap:2px;margin-inline-start:var(--mdc-icon-size,24px);vertical-align:middle;font-size:var(--ha-font-size-m,16px)}";
         shadow.prepend(s);
