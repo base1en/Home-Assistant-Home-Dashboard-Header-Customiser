@@ -140,6 +140,8 @@
     const style = shadow.querySelector("style.overview-title-style");
     const toolbar = shadow.querySelector(".toolbar");
 
+    /* Replace "Home" with your chosen language. Examples: 
+    * German	"Startseite", French "Accueil", Spanish	"Inicio", Italian	"Home", Dutch	"Thuis", Swedish	"Hem", Portuguese	"Início", Danish/Norwegian	"Hjem", Polish	"Dom". */
     if (SCOPED()) {
       if (!style) {
         const s = document.createElement("style");
