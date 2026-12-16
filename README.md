@@ -30,16 +30,18 @@ future update from HA breaks it.
 * Because it targets internal frontend structure it is version-sensitive; see
 [Upgrade risk](#upgrade-risk-and-architectural-trade-offs).
 
-## Known cosmetic issue
+## Known issues
 
-On HA reload or system boot the old view (Overview text, no icons) may remain until 
+- On HA reload or system boot the old view (Overview text, no icons) may remain until 
 this module is injected. If this happens and it doesn't resolve itself, wait until HA has finished loading, then either refresh
 the page or switch to another view and then return to the overview page.
-
 Ctrl+F5/Ctrl+Shift+R will not fix this issue while HA is still loading.
-
 This is a cosmetic startup/reload issue and does not affect the module once it
 has been injected.
+- Renaming the dashboard shortcuts lead to, or changing where the shortcut leads sometimes results in stale cache,
+Ctrl+F5/Ctrl+Shift+R will not fix this issue, appending "?v=(the current date in yyyy/mm/dd)" to the broken shortcut
+line in the JS to bust the cache and a home assistant restart resolves it. If you're using the MCP component of HA,
+the LLM you have linked up to it can do this for you
 
 ## What problem it solves
 
