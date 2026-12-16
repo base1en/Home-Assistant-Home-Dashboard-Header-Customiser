@@ -42,7 +42,7 @@ This module solves both problems by directly augmenting the native header: it vi
 
 ## What it does
 
-- Displays **"Home"** instead of "Overview" in the built-in Home Dashboard header. The underlying Home Assistant title and localisation are not changed.
+- Displays **"Home"** instead of "Overview" in the built-in Home Dashboard header. The underlying Home Assistant title and localisation are not changed. This can be localised for your language or changed to something else to suit your preference via the configuration block in the script. 
 - Adds a row of **shortcut icon buttons** immediately to the right of the title, rendered as native `ha-icon-button` controls with `ha-icon` elements inside them.
 - Shortcuts navigate using Home Assistant's own router semantics, so browser Back/Forward navigation continues to work without a page reload.
 - The module is scoped **only** to the built-in Home Dashboard routes: `/`, `/home` and `/home/overview`. Home Dashboard sub-views and all other dashboards are left untouched.
