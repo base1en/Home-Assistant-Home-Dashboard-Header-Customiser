@@ -144,10 +144,9 @@ same component for icon rendering.
 
 ## Localisation
 
-The module displays "Home" as the dashboard title. To change this to another
-language, move to line 149 in `overview-title.js`: and read the comment
+The module displays "Home" as the dashboard title. To change this to another language, go to approximately line 149 in overview-title.js and read the accompanying comment.
 
-Doublecheck that line 151 reads:
+Double-check that the line directly beneath the comment contains the following CSS string:
 ```js
 '.main-title::before{content:"Home";font-size:1.5rem;display:inline-block;line-height:1;vertical-align:middle}'
 ```
