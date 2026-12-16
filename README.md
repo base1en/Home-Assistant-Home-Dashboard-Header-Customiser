@@ -201,7 +201,7 @@ If the browser appears to be loading an older version of the module, use the cac
 
 ## Development
 
-This project was developed with AI assistance, including documentation, code review, debugging and research into Home Assistant's frontend implementation.
+This project was developed with AI assistance on a live system, including documentation, code, code review, debugging and research into Home Assistant's frontend implementation.
 
 The resulting code was developed and tested against the author's live Home Assistant installation using the [Home Assistant OpenCode integration](https://github.com/magnusoverli/opencode) and the MCP access it provides. The module does not require the use of any AI-related tooling or integrations to use.
 
