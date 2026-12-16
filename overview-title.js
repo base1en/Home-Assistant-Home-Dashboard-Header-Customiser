@@ -32,16 +32,33 @@
   /* ============================================================
    * CONFIGURATION - the only section you normally need to edit.
    * ============================================================
-   * SHORTCUTS: the icon buttons shown in the header, to the right of the
-   * "Home" title. Each entry needs:
+   *
+   * HOME_TITLE: the dashboard title displayed in the header.
+   * Change "Home" to your preferred title or language.
+   * Avoid quotation marks, backslashes and unusual Unicode
+   * characters. Standard accented characters are fine.
+   * The title can be any text, provided it follows these restrictions.
+   * 
+   * Localised examples for "Home": German "Startseite", French "Accueil",
+   * Spanish "Inicio", Italian "Home", Dutch "Thuis", Swedish "Hem",
+   * Portuguese "Início", Danish/Norwegian "Hjem", Polish "Dom".
+   * 
+   * SHORTCUTS: the icon buttons shown in the header, to the right
+   * of the dashboard title. Each entry needs:
    *   icon  - an MDI icon name, e.g. "mdi:cctv" (see README).
-   *   label - short text used as the button tooltip and aria-label.
+   *   label - short text used for the button tooltip and aria-label.
    *   path  - the dashboard URL to navigate to, e.g. "/my-dashboard".
    *
    * The three entries below are the author's example dashboards. Replace
    * them with your own paths, and add or remove entries freely - the button
-   * row grows to fit.
+   * row grows to fit. 
+   *
+   * Home Assistant/HAB requires a hyphen in dashboard URL paths, as shown in
+   * the examples below. Paths without one may be rejected as invalid_format.
    */
+
+  const HOME_TITLE = "Home";
+  
   const SHORTCUTS = [
     {
       icon: "mdi:power-plug",
@@ -146,9 +163,7 @@
         s.className = "overview-title-style";
         s.textContent =
           ".main-title{font-size:0!important}" +
-    /* Replace "Home" with your chosen language. Examples: 
-     * German "Startseite", French "Accueil", Spanish "Inicio", Italian "Home", Dutch "Thuis", Swedish "Hem", Portuguese "Início", Danish/Norwegian "Hjem", Polish "Dom". */
-          '.main-title::before{content:"Home";font-size:1.5rem;display:inline-block;line-height:1;vertical-align:middle}' +
+          '.main-title::before{content:"' + HOME_TITLE + '";font-size:1.5rem;display:inline-block;line-height:1;vertical-align:middle}' +
           "div.overview-shortcuts{display:inline-flex;align-items:center;gap:2px;margin-inline-start:var(--mdc-icon-size,24px);vertical-align:middle;font-size:var(--ha-font-size-m,16px)}";
         shadow.prepend(s);
       }
