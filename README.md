@@ -26,15 +26,15 @@ future update from HA breaks it.
 
 ## Tested on
 
-* Home Assistant Operating System 18.3 → 18.4, Core 2026.9.2 → 2026.12.0, Frontend 20260826.7 → 20261125.4 
+* Home Assistant Operating System 18.3 → 18.4, Core 2026.9.2 → 2026.12.4, Frontend 20260826.7 → 20261125.4 
 * Because it targets internal frontend structure it is version-sensitive; see
 [Upgrade risk](#upgrade-risk-and-architectural-trade-offs).
 
 ## Known issues
 
 - On HA reload or system boot the old view (Overview text, no icons) may remain until 
-this module is injected. If this happens and it doesn't resolve itself, wait until HA has finished loading, then either refresh
-the page or switch to another view and then return to the overview page.
+this module is injected. If this happens and it doesn't resolve itself, wait until HA has finished loading, then either hard refresh
+the page or switch to another view and then return to the overview page – if both fail, close the relevant browser tab and reopen the landing page in a new one.
 Ctrl+F5/Ctrl+Shift+R will not fix this issue while HA is still loading.
 This is a cosmetic startup/reload issue and does not affect the module once it
 has been injected.
