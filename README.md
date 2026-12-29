@@ -21,12 +21,12 @@ This module works on the author's Home Assistant installation and has been teste
 
 ## Tested on
 
-- Home Assistant Operating System 18.3 → 18.4, Core 2026.9.2 → 2026.12.0, Frontend 20260826.7 → 20261125.4.
+- Home Assistant Operating System 18.3 → 18.4, Core 2026.9.2 → 2026.12.4, Frontend 20260826.7 → 20261125.4.
 - Because it targets internal frontend structure, it is version-sensitive; see [Upgrade risk](#upgrade-risk-and-architectural-trade-offs).
 
 ## Known issues
 
-- **Brief original header during startup or reload:** On Home Assistant reload or system boot, the original Overview title may initially appear without the shortcut icons. The module needs the Home Dashboard panel and its frontend elements to exist before it can modify the header. It retries every 200ms, for up to 20 attempts (approximately four seconds). If the original header remains after Home Assistant has finished loading, refresh the page or switch to another view and return to the Home Dashboard. This is a cosmetic startup/reload issue and does not affect the module once attached.
+- **Brief original header during startup or reload:** On Home Assistant reload or system boot, the original Overview title may initially appear without the shortcut icons. The module needs the Home Dashboard panel and its frontend elements to exist before it can modify the header. It retries every 200ms, for up to 20 attempts (approximately four seconds). If the original header remains after Home Assistant has finished loading, refresh the page or switch to another view and return to the Home Dashboard – if both fail, close the relevant browser tab and reopen the landing page in a new one. This is a cosmetic startup/reload issue and does not affect the module once attached.
 
 - **Stale browser cache:** After editing the JavaScript file, the browser may continue executing an older cached copy even when the file on the Home Assistant server has been updated. A normal browser hard-refresh may not resolve this. If it occurs, append or change a cache-busting query parameter on the module URL in `frontend.extra_module_url`, then restart Home Assistant. For example, change `/local/overview-title.js` to `/local/overview-title.js?v=20261216`. The version number is arbitrary; change it whenever you need to force the browser to request a fresh copy.
 
